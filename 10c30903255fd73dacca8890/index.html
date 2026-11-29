@@ -360,8 +360,8 @@
       <span class="f-word">影像完成了</span>
       <span class="f-sub">就放在這裡，陪妳聽歌</span>
     </div>
-    <!-- 影像已完成（2026-11-08）：video 已接上 src="mtv.mp4" 並移除 data-pending，播放器即出現；步行與 hold 邏輯不需改動 -->
-    <video id="mtv" controls preload="none" playsinline webkit-playsinline x5-playsinline x5-video-player-type="h5-page" src="mtv.mp4">
+    <!-- 影像已完成（2026-11-08）：video 已接上 src 並移除 data-pending，播放器即出現；步行與 hold 邏輯不需改動。2026-11-29 全瀏覽器修復：src 改 mtv-v2.mp4（yuv420p 限範圍＋bt709＋faststart 重編碼，Safari 不再拒播）、preload 改 metadata（消除 Chrome 冷啟動黑屏等待）、加 poster="mtv-poster.jpg"（2.5s 標題卡幀） -->
+    <video id="mtv" controls preload="metadata" poster="mtv-poster.jpg" playsinline webkit-playsinline x5-playsinline x5-video-player-type="h5-page" src="mtv-v2.mp4">
       您的瀏覽器不支援影片播放。
     </video>
     <div class="mvbtns">
